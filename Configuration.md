@@ -1,8 +1,8 @@
 # Configuration (config.yml)
 
 This page covers `plugins/KoyaAttribute/config.yml` — plugin behavior.
-Menu appearance lives in [gui.yml](GUI-Customization.md) instead, and
-shop items live under [attributes/](Attributes.md).
+Menu appearance lives in [gui.yml](GUI-Customization) instead, and
+shop items live under [attributes/](Attributes).
 
 ## Language
 
@@ -11,7 +11,7 @@ Language: "en"
 ```
 
 Selects which file under `langs/` is active, by name without the `.yml`
-extension. See [Localization](Localization.md) for adding your own.
+extension. See [Localization](Localization) for adding your own.
 
 ## Profile
 
@@ -91,7 +91,7 @@ Attributes:
   player is automatically given each attribute's `Default:` tier (or its
   first declared tier, if `Default:` isn't set) for free. Any individual
   attribute file can override this with its own `AutoGrantDefault:`
-  field — see [Attributes](Attributes.md#default-tier).
+  field — see [Attributes](Attributes#default-tier).
 - `HideDefaultOnlyInLists` — if a player owns nothing but the free
   auto-granted default tier of an attribute, hide that attribute from
   My Purchases and Profile entirely. It isn't really a purchase yet,
@@ -106,7 +106,7 @@ Economy:
 ```
 
 - `Default` — which economy a tier's price uses when it doesn't specify
-  one explicitly. See [Economy](Economy.md) for the full pricing format,
+  one explicitly. See [Economy](Economy) for the full pricing format,
   including requiring several economies on one tier.
 - `DecimalFormat` — a `java.text.DecimalFormat` pattern used wherever a
   raw number needs formatting (mostly as a fallback if an economy
