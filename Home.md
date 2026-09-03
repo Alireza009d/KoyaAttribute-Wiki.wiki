@@ -21,7 +21,7 @@ styling work without touching plugin behavior.
 - [Economy](Economy) — pricing, multi-economy purchases, adding a provider
 - [GUI Customization](GUI-Customization) — `gui.yml`, layouts, sounds, custom patterns
 - [Commands and Permissions](Commands-and-Permissions)
-- [Localization](Localization.md) — translating the plugin, adding a language
+- [Localization](Localization) — translating the plugin, adding a language
 - [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
 
 ## At a glance
@@ -32,4 +32,4 @@ styling work without touching plugin behavior.
 | Economy      | Vault, PlayerPoints, or both at once per tier |
 | Requirements | Permission, XP, previous attribute owned, money held, item held, playtime, game mode, world, PlaceholderAPI expression |
 | Menus        | Shop, My Purchases, per-attribute view, read-only profile card |
-| Version      | 1.19.3+ — see [Installation](Installation.md) |
+| Version      | 1.19.3+ — see [Installation](Installation) |
