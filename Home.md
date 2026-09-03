@@ -14,15 +14,15 @@ styling work without touching plugin behavior.
 
 ## Pages
 
-- [Installation](Installation.md) — requirements, first run, folder layout
-- [Configuration](Configuration.md) — `config.yml` reference
-- [Attributes](Attributes.md) — writing shop entries under `attributes/`
-- [Requirements](Requirements.md) — the nine requirement types tiers can be gated behind
-- [Economy](Economy.md) — pricing, multi-economy purchases, adding a provider
-- [GUI Customization](GUI-Customization.md) — `gui.yml`, layouts, sounds, custom patterns
-- [Commands and Permissions](Commands-and-Permissions.md)
+- [Installation](Installation) — requirements, first run, folder layout
+- [Configuration](Configuration) — `config.yml` reference
+- [Attributes](Attributes) — writing shop entries under `attributes/`
+- [Requirements](Requirements) — the nine requirement types tiers can be gated behind
+- [Economy](Economy) — pricing, multi-economy purchases, adding a provider
+- [GUI Customization](GUI-Customization) — `gui.yml`, layouts, sounds, custom patterns
+- [Commands and Permissions](Commands-and-Permissions)
 - [Localization](Localization.md) — translating the plugin, adding a language
-- [FAQ and Troubleshooting](FAQ-and-Troubleshooting.md)
+- [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
 
 ## At a glance
 
